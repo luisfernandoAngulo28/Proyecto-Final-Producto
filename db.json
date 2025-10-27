@@ -1,0 +1,255 @@
+{
+    "categories": [
+        {
+            "id": 1,
+            "name": "accesorios",
+            "products": [
+                {
+                    "id": 1,
+                    "name": "Lápiz óptico para iPad JAMJAKE",
+                    "brand": "JAMJAKE",
+                    "description": "Lápiz óptico para iPad con rechazo de palma y carga rápida, compatible con Apple iPad Pro, Air, Mini.",
+                    "price": 124.49,
+                    "currency": "BOB",
+                    "discount": 40,
+                    "old_price": 207.53,
+                    "colors": ["Blanco", "Negro", "Azul", "Rosado", "Púrpura", "Blanco Azul", "Blanco Rosa", "Amarillo"],
+                    "image": "https://m.media-amazon.com/images/I/414C25OyjML._AC_SX466_.jpg"
+                },
+                {
+                    "id": 2,
+                    "name": "ESR Funda para iPhone 17 Pro Max",
+                    "brand": "ESR",
+                    "description": "Funda con control de cámara, compatible con MagSafe, protección de grado militar, transparente.",
+                    "price": 55.29,
+                    "currency": "BOB",
+                    "discount": 20,
+                    "old_price": 69.13,
+                    "colors": ["transparente (A-Clear)", "B-Clear Negro", "B-Clear Shimmer", "B - negro escarchado", "B - Verde escarchado", "B - Naranja escarchada", "B - Rosa escarchado", "Azul", "Púrpura"],
+                    "image": "https://m.media-amazon.com/images/I/710LLWDdufL._AC_SX679_.jpg"
+                },
+                {
+                    "id": 3,
+                    "name": "FireNova Funda magnética para iPhone 17 Pro",
+                    "brand": "FireNova",
+                    "description": "Funda magnética compatible con MagSafe, botón de control de cámara, silicona, protección antiarañazos.",
+                    "price": 82.83,
+                    "currency": "BOB",
+                    "discount": 20,
+                    "old_price": 103.66,
+                    "colors": ["Negro", "Verde alpino", "Azul", "Calke Green", "Tiza rosado", "morado", "Rojo Profundo", "Rosa encendido", "Caqui", "Azul Klein", "Lavanda Gris", "Azul/claro", "Marrón claro", "Púrpura claro", "Lila Púrpura", "Verde medianoche", "Verde (Mint Green)", "Titanio natural", "Azul marino", "Naranja", "Arena rosa.", "Ciruela", "Azul-cielo", "Gris espacial", "Piedra", "verde azulado", "Blanco", "Amarillo"],
+                    "image": "https://m.media-amazon.com/images/I/615ZIRT8gfL._AC_SY300_SX300_QL70_FMwebp_.jpg"
+                },
+                {
+                    "id": 4,
+                    "name": "VANMASS Soporte de teléfono para automóvil",
+                    "brand": "VANMASS",
+                    "description": "Soporte de teléfono para automóvil de grado militar, succión y clip mejorados, compatible con la mayoría de teléfonos y vehículos.",
+                    "price": 179.71,
+                    "currency": "BOB",
+                    "discount": 35,
+                    "old_price": 276.73,
+                    "colors": ["Negro", "Azul", "Verde", "Púrpura", "Rojo", "Blanco"],
+                    "image": "https://m.media-amazon.com/images/I/81p1uVT98KL._AC_SX679_.jpg"
+                },
+                {
+                    "id": 5,
+                    "name": "Auriculares Bluetooth Trucker Necode",
+                    "brand": "Necode",
+                    "description": "Auriculares inalámbricos con micrófono, doble cancelación de ruido, 55 horas de trabajo.",
+                    "price": 194.04,
+                    "currency": "BOB",
+                    "discount": 15,
+                    "old_price": 228.29,
+                    "colors": ["Negro"],
+                    "image": "https://m.media-amazon.com/images/I/61vK3WAD3LL._AC_SX466_.jpg"
+                },
+                {
+                    "id": 6,
+                    "name": "Smartish Funda tipo cartera para iPhone 17 Pro",
+                    "brand": "Smartish",
+                    "description": "Funda tipo cartera, soporte para tarjetas, protectora, para iPhone 17 Pro.",
+                    "price": 172.93,
+                    "currency": "BOB",
+                    "discount": 29,
+                    "old_price": 242.13,
+                    "colors": ["traje de noche negro", "Blues en el Verde", "so jaded", "[Montañas en movimiento]", "[Flor de cerezo]", "[Madera de nogal]"],
+                    "image": "https://m.media-amazon.com/images/I/71aqG4M7yUL._AC_SX679_.jpg"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "relojes",
+            "products": [
+                {
+                    "id": 7,
+                    "name": "Amazon Essentials Reloj para hombre",
+                    "brand": "Amazon Essentials",
+                    "description": "Reloj con correa fácil de leer para hombre, color marrón/dorado.",
+                    "price": 150.86,
+                    "currency": "BOB",
+                    "image": "https://m.media-amazon.com/images/I/816p5ZS1NoL._AC_SY550_.jpg"
+                },
+                {
+                    "id": 8,
+                    "name": "Casio Serie A158WA Reloj digital unisex",
+                    "brand": "Casio",
+                    "description": "Reloj digital unisex vintage, WR, cronómetro, alarma diaria, luz LED, batería de 7 años.",
+                    "price": 172.93,
+                    "currency": "BOB",
+                    "discount": 17,
+                    "old_price": 207.25,
+                    "colors": ["plateado", "Plateado/Dorado"],
+                    "image": "https://m.media-amazon.com/images/I/611typKnTvL._AC_SY550_.jpg"
+                },
+                {
+                    "id": 9,
+                    "name": "Smart Watch Boquaw para hombre/mujer",
+                    "brand": "Boquaw",
+                    "description": "Smartwatch fitness, llamadas, resistente al agua, monitor de ritmo cardíaco, SpO2, podómetro.",
+                    "price": 685.08,
+                    "currency": "BOB",
+                    "colors": ["Black-C"],
+                    "image": "https://m.media-amazon.com/images/I/61AmAxCq8ZL._AC_SX466_.jpg"
+                },
+                {
+                    "id": 10,
+                    "name": "Asan Ge Reloj de enfermera",
+                    "brand": "Asan Ge",
+                    "description": "Reloj de enfermera profesional, función luminosa, resistencia al agua 3ATM, correa de silicona.",
+                    "price": 172.93,
+                    "currency": "BOB",
+                    "colors": ["Blue", "Negro"],
+                    "image": "https://m.media-amazon.com/images/I/715XKOhYI7L._AC_SY535_.jpg"
+                }
+            ]
+        },
+        {
+        "id": 3,
+        "name": "laptops",
+        "products": [
+            {
+                "id": 11,
+                "name": "SGIN Computadora portátil 15.6''",
+                "brand": "SGIN",
+                "description": "Computadora portátil de 15.6 pulgadas, Win 11, 16GB RAM, 1024GB SSD, Core i3-10100Y, teclado retroiluminado, batería 53.2Wh, WiFi 6, pantalla IPS FHD.",
+                "price": 2767.93,
+                "currency": "BOB",
+                "discount": 71,
+                "old_price": 9687.93,
+                "color": "Gris",
+                "ram": "16 GB",
+                "storage": "1024 GB SSD",
+                "cpu": "Core i3-10100Y",
+                "screen_size": "15.6 Pulgadas",
+                "os": "Windows 11",
+                "image": "https://m.media-amazon.com/images/I/7139M8uxlIL._AC_SX466_.jpg"
+            },
+            {
+                "id": 12,
+                "name": "HP Stream - Laptop BrightView HD 14''",
+                "brand": "HP",
+                "description": "Laptop BrightView HD de 14 pulgadas, Intel Celeron N4120, 16GB RAM, 416GB almacenamiento, gráficos Intel UHD, cámara 720p, Wi-Fi.",
+                "price": 2069.08,
+                "currency": "BOB",
+                "discount": 25,
+                "old_price": 2761.08,
+                "color": "Oro",
+                "ram": "16 GB",
+                "storage": "416 GB",
+                "cpu": "Intel Celeron N4120",
+                "screen_size": "14 Pulgadas",
+                "os": "Windows 11 S",
+                "image": "https://m.media-amazon.com/images/I/71wVOooh9pL._AC_SX466_.jpg"
+            },
+            {
+                "id": 13,
+                "name": "Apple MacBook Air 2025 13'' M4",
+                "brand": "Apple",
+                "description": "MacBook Air 2025 de 13 pulgadas con chip M4, pantalla retina líquida, 24GB RAM, 512GB SSD, Mac OS.",
+                "price": 8232.38,
+                "currency": "BOB",
+                "color": "midnight",
+                "ram": "24 GB",
+                "storage": "512 GB SSD",
+                "cpu": "Apple M4",
+                "screen_size": "13.6 Pulgadas",
+                "os": "Mac OS",
+                "image": "https://m.media-amazon.com/images/I/71cWZUr9SVL._AC_SX522_.jpg"
+            },
+            {
+                "id": 14,
+                "name": "HP Computadora portátil 14''",
+                "brand": "HP",
+                "description": "Computadora portátil 14, Intel Celeron N4020, 4GB RAM, 64GB almacenamiento, pantalla HD, Windows 11 Home, gráficos 4K.",
+                "price": 1189.55,
+                "currency": "BOB",
+                "discount": 25,
+                "old_price": 1591.53,
+                "color": "blanco (Snowflake White)",
+                "ram": "4 GB",
+                "storage": "64 GB",
+                "cpu": "Celeron N4020",
+                "screen_size": "14 Pulgadas",
+                "os": "Windows 11 S",
+                "image": "https://m.media-amazon.com/images/I/815uX7wkOZS._AC_SX466_.jpg"
+            },
+            {
+                "id": 15,
+                "name": "Dell Inspiron 15.6''",
+                "brand": "Dell",
+                "description": "Laptop para negocios y estudiantes, 15.6 pulgadas, Windows 11 Pro, 32GB RAM, 1TB SSD, Intel i5-1155G7, pantalla táctil IPS FHD, teclado numérico, HDMI.",
+                "price": 3937.48,
+                "currency": "BOB",
+                "color": "Negro",
+                "ram": "32 GB",
+                "storage": "1 TB SSD",
+                "cpu": "Core i5-1155G7",
+                "screen_size": "15.6 Pulgadas",
+                "os": "Windows 11 Pro",
+                "image": "https://m.media-amazon.com/images/I/61Wc1fDGJuL._AC_SX466_PIbundle-3,TopRight,0,0_SH20_.jpg"
+            },
+            {
+                "id": 16,
+                "name": "HP Computadora portátil empresarial 15.6''",
+                "brand": "HP",
+                "description": "Computadora portátil empresarial de 15.6'', Office 2024, Copilot AI Chat, pantalla táctil HD, Intel 6-Core i3-1215U, 16GB RAM, 1TB SSD, Windows 11 Pro.",
+                "price": 3203.96,
+                "currency": "BOB",
+                "color": "plateado",
+                "ram": "16 GB",
+                "storage": "1 TB SSD",
+                "cpu": "i3-1215U",
+                "screen_size": "15.6 Pulgadas",
+                "os": "Windows 11 Pro",
+                "image": "https://m.media-amazon.com/images/I/71UQNKqfBDL._AC_SX466_.jpg"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "smartphones",
+        "products": [
+            {
+                "id": 17,
+                "name": "Samsung Galaxy S23 Ultra",
+                "brand": "Samsung",
+                "description": "Smartphone Galaxy S23 Ultra, 256GB, 12GB RAM, cámara cuádruple de 200MP, pantalla AMOLED de 6.8'', batería de 5000mAh.",
+                "price": 5999.99,
+                "currency": "BOB",
+                "image": "https://m.media-amazon.com/images/I/91BG1gW3YlL._AC_SX679_.jpg"
+            },
+            {
+                "id": 18,
+                "name": "iPhone 15 Pro Max",
+                "brand": "Apple",
+                "description": "iPhone 15 Pro Max, 512GB, color azul alpino, chip A17 Pro, pantalla Super Retina XDR de 6.7'', cámara triple de 48MP.",
+                "price": 8999.99,
+                "currency": "BOB",
+                "image": "https://m.media-amazon.com/images/I/61fXcCk0JDL._AC_SX679_.jpg"
+            }
+        ]
+    }
+    ]
+}
